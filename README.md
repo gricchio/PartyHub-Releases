@@ -19,7 +19,7 @@ A party game shelf for Fire TV. The TV is the shared screen and everyone's phone
 
 ## The games
 
-24 games so far, as of version 17.
+24 games so far, as of version 18.
 
 ### Work together
 
