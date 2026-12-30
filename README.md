@@ -20,7 +20,7 @@ A party game shelf for Fire TV™, Google TV™ and Android TV™. The TV is the
 
 ## The games
 
-28 games so far, as of version 20.
+28 games so far, as of version 21.
 
 ### Work together
 
@@ -72,12 +72,13 @@ A party game shelf for Fire TV™, Google TV™ and Android TV™. The TV is the
 
 ## Which TVs it works on
 
-One file, `app-20.apk`, covers all of these:
+One file, `app-21.apk`, covers all of these:
 
 | Works | Doesn't |
 |---|---|
 | Fire TV sticks, cubes and TVs that run Fire OS | Fire TV models that run Vega OS |
-| Google TV and Android TV: Chromecast with Google TV, Google TV Streamer, onn, NVIDIA Shield, and Sony, TCL, Hisense or Philips sets with Google TV | Roku, Samsung (Tizen), LG (webOS), Apple TV and Vizio. They can't run Android apps |
+| Google TV and Android TV: Chromecast with Google TV, Google TV Streamer, onn, NVIDIA Shield, and Sony, TCL, Hisense or Philips sets with Google TV | Samsung (Tizen), LG (webOS), Apple TV and Vizio. They can't run Android apps |
+| Roku TVs, sticks and boxes, with the separate Roku app below (new, still being tried out) | |
 | Android boxes, tablets and phones on Android 7 or newer, with Android System WebView up to date | |
 
 For a TV on the right side, plug in any device from the left side.
@@ -86,9 +87,20 @@ For a TV on the right side, plug in any device from the left side.
 
 1. Turn on developer options on the TV. Open the About page in its settings and press OK on the build or device name 7 times.
 2. In developer options, turn on ADB (or USB or wireless) debugging.
-3. On a computer with [ADB](https://developer.android.com/tools/adb): `adb connect <the TV's address>`, then `adb install -r app-20.apk`.
+3. On a computer with [ADB](https://developer.android.com/tools/adb): `adb connect <the TV's address>`, then `adb install -r app-21.apk`.
 
 **No computer?** Use a downloader app on the TV and enter `https://github.com/gricchio/PartyHub-Releases/raw/main/PartyHub.apk`. The TV will ask you to allow installs from that app first. Either way, phones and the TV need to be on the same home network.
+
+## Install on Roku
+
+Roku can't run Android apps, so it has its own small app that plays the same games.
+
+1. On the Roku remote, press Home three times, Up twice, then Right, Left, Right, Left, Right. Turn on the installer and choose a password.
+2. On a computer on the same Wi-Fi, download `https://github.com/gricchio/PartyHub-Releases/raw/main/PartyHub-Roku.zip`. Don't unzip it.
+3. Open the address the Roku showed you in a browser. The user name is `rokudev`.
+4. Choose Upload, pick the zip, then Install.
+
+**The first phone or computer to join runs the games for the TV.** Keep its page open. A laptop works best for long nights and 3D games, and the sound comes from that device. When new games come out, Party Hub offers them on its start screen.
 
 ## Easier to see, hear and play
 
@@ -108,4 +120,4 @@ The files here are the finished, signed app and game packs. The app ignores anyt
 
 Party Hub™ is independent. It isn't made, sponsored or approved by any other game or game maker. When the app says a game is "like" another one, that only describes how it plays. Those names, including CATAN®, YAHTZEE®, BATTLESHIP®, SCRABBLE®, Wheel of Fortune®, Family Feud®, The Price Is Right®, Kahoot!®, Wits & Wagers®, Telestrations®, Azul™, Cartographers™, Codenames™, Fibbage™, FTL™, Golf With Your Friends™, Just One™, Overcooked™, Perudo™, Sushi Go!™, TRON™ and Wii™, belong to their owners.
 
-Android™ and Google TV™ are trademarks of Google LLC. Fire TV™ is a trademark of Amazon.com, Inc. or its affiliates. Wi-Fi® is a registered trademark of Wi-Fi Alliance. QR Code is a registered trademark of DENSO WAVE INCORPORATED. Roku, Samsung, LG, Apple TV, Vizio, NVIDIA Shield, Sony, TCL, Hisense, Philips and onn are named only to say what works.
+Android™ and Google TV™ are trademarks of Google LLC. Fire TV™ is a trademark of Amazon.com, Inc. or its affiliates. Wi-Fi® is a registered trademark of Wi-Fi Alliance. QR Code is a registered trademark of DENSO WAVE INCORPORATED. Roku is a trademark of Roku, Inc. Samsung, LG, Apple TV, Vizio, NVIDIA Shield, Sony, TCL, Hisense, Philips and onn are named only to say what works.
