@@ -1,8 +1,21 @@
-<p align="center"><img src="banner.png" alt="Party Hub" width="640"></p>
+<p align="center"><img src="images/banner.png" alt="Party Hub" width="640"></p>
 
 # Party Hub
 
 A party game shelf for Fire TV. The TV is the shared screen and everyone's phone is a controller. Up to 8 people scan the code on the TV and play in their phone's browser. There's nothing to install on the phones, and a computer's browser works too.
+
+<p align="center"><img src="images/home.jpg" alt="The Party Hub home screen: a bookcase of game boxes with the players standing on top" width="860"></p>
+
+## What it looks like
+
+| On the TV | |
+|---|---|
+| <img src="images/rust-bucket.jpg" alt="Rust Bucket: a ship with fires, a leak and a crew member down"><br>**Rust Bucket** | <img src="images/treasure-dig.jpg" alt="Treasure Dig: loaders digging in a dirt lot"><br>**Treasure Dig** |
+| <img src="images/reef-makers.jpg" alt="Reef Makers: four players' colorful reef maps"><br>**Reef Makers** | |
+
+| On the phones | | |
+|---|---|---|
+| <img src="images/phone-reef.jpg" alt="Placing a piece in Reef Makers"><br>**Reef Makers** | <img src="images/phone-beacon.jpg" alt="The keeper's secret map in Beacon"><br>**Beacon** | <img src="images/phone-road-trip.jpg" alt="Choosing a card in Road Trip"><br>**Road Trip** |
 
 ## The games
 
