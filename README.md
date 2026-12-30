@@ -2,7 +2,7 @@
 
 # Party Hub
 
-A party game shelf for Fire TV. The TV is the shared screen and everyone's phone is a controller. Up to 8 people scan the code on the TV and play in their phone's browser. There's nothing to install on the phones, and a computer's browser works too.
+A party game shelf for Fire TV, Google TV and Android TV. The TV is the shared screen and everyone's phone is a controller. Up to 8 people scan the code on the TV and play in their phone's browser. There's nothing to install on the phones, and a computer's browser works too.
 
 <p align="center"><img src="images/home.jpg" alt="The Party Hub home screen: a bookcase of game boxes with the players standing on top" width="860"></p>
 
@@ -19,7 +19,7 @@ A party game shelf for Fire TV. The TV is the shared screen and everyone's phone
 
 ## The games
 
-24 games so far, as of version 18.
+24 games so far, as of version 19.
 
 ### Work together
 
@@ -64,6 +64,32 @@ A party game shelf for Fire TV. The TV is the shared screen and everyone's phone
 | **Lantern Night** | Draft lanterns. Light up your own sky. |
 | **Reef Makers** | Everyone draws a secret reef, one card at a time. |
 | **Road Trip** | Keep one, pass the rest. Pack the best car. |
+
+## Which TVs it works on
+
+One file, `app-19.apk`, covers all of these:
+
+| Works | Doesn't |
+|---|---|
+| Fire TV sticks, cubes and TVs that run Fire OS | Fire TV models that run Vega OS |
+| Google TV and Android TV: Chromecast with Google TV, Google TV Streamer, onn, NVIDIA Shield, and Sony, TCL, Hisense or Philips sets with Google TV | Roku, Samsung (Tizen), LG (webOS), Apple TV and Vizio. They can't run Android apps |
+| Android boxes, tablets and phones on Android 7 or newer, with Android System WebView up to date | |
+
+For a TV on the right side, plug in any device from the left side.
+
+## Install
+
+1. Turn on developer options on the TV. Open the About page in its settings and press OK on the build or device name 7 times.
+2. In developer options, turn on ADB (or USB or wireless) debugging.
+3. On a computer with [ADB](https://developer.android.com/tools/adb): `adb connect <the TV's address>`, then `adb install -r app-19.apk`.
+
+**No computer?** Use a downloader app on the TV and enter `https://github.com/gricchio/PartyHub-Releases/raw/main/PartyHub.apk`. The TV will ask you to allow installs from that app first. Either way, phones and the TV need to be on the same home network.
+
+## Easier to see, hear and play
+
+- **On the TV:** press up from the top shelf for sound, picture size, less motion and more time to answer. The host can change these from a phone.
+- **On phones:** the games work with a keyboard, read their prompts to screen readers, follow the phone's reduced motion setting, and let you turn vibration off.
+- **Colors:** each player also has their own icon, and game pieces carry shapes or words as well as colors.
 
 ## Updates
 
