@@ -1,8 +1,8 @@
 <p align="center"><img src="images/banner.png" alt="Party Hub" width="640"></p>
 
-# Party Hub
+# Party Hub™
 
-A party game shelf for Fire TV, Google TV and Android TV. The TV is the shared screen and everyone's phone is a controller. Up to 8 people scan the code on the TV and play in their phone's browser. There's nothing to install on the phones, and a computer's browser works too.
+A party game shelf for Fire TV™, Google TV™ and Android TV™. The TV is the shared screen and everyone's phone is a controller. Up to 8 people scan the code on the TV and play in their phone's browser. There's nothing to install on the phones, and a computer's browser works too.
 
 <p align="center"><img src="images/home.jpg" alt="The Party Hub home screen: a bookcase of game boxes with the players standing on top" width="860"></p>
 
@@ -10,6 +10,7 @@ A party game shelf for Fire TV, Google TV and Android TV. The TV is the shared s
 
 | On the TV | |
 |---|---|
+| <img src="images/little-links.jpg" alt="Little Links: a mini golf hole with a spinning wheel"><br>**Little Links** | <img src="images/ten-pin-night.jpg" alt="Ten Pin Night: a strike with pins flying"><br>**Ten Pin Night** |
 | <img src="images/rust-bucket.jpg" alt="Rust Bucket: a ship with fires, a leak and a crew member down"><br>**Rust Bucket** | <img src="images/treasure-dig.jpg" alt="Treasure Dig: loaders digging in a dirt lot"><br>**Treasure Dig** |
 | <img src="images/reef-makers.jpg" alt="Reef Makers: four players' colorful reef maps"><br>**Reef Makers** | <img src="images/road-trip.jpg" alt="Road Trip: what each player has packed so far"><br>**Road Trip** |
 
@@ -19,7 +20,7 @@ A party game shelf for Fire TV, Google TV and Android TV. The TV is the shared s
 
 ## The games
 
-24 games so far, as of version 19.
+28 games so far, as of version 20.
 
 ### Work together
 
@@ -32,6 +33,8 @@ A party game shelf for Fire TV, Google TV and Android TV. The TV is the shared s
 
 | Game | What it is |
 |---|---|
+| **Little Links** | Mini golf. Pull back and putt. |
+| **Ten Pin Night** | Swipe to bowl. Curve it for hook. |
 | **Nate’s Dig Site** | Drive a loader. Move some dirt. |
 | **Treasure Dig** | Follow the beeps. Dig up the loot. |
 | **Tank Yard** | Bounce shots. Knock out your friends. |
@@ -56,6 +59,8 @@ A party game shelf for Fire TV, Google TV and Android TV. The TV is the shared s
 | Game | What it is |
 |---|---|
 | **Hold’em Night** | Texas hold’em, played in units. |
+| **Cribbage** | Peg your way to 121. The TV counts the hands. |
+| **Sheepshead** | Pick, bury, call a partner. Queens are the boss. |
 | **Yacht Dice** | Five dice, thirteen boxes. |
 | **Farkle** | Roll again or bank it? |
 | **Liar’s Dice** | Hide your dice. Call the bluff. |
@@ -67,7 +72,7 @@ A party game shelf for Fire TV, Google TV and Android TV. The TV is the shared s
 
 ## Which TVs it works on
 
-One file, `app-19.apk`, covers all of these:
+One file, `app-20.apk`, covers all of these:
 
 | Works | Doesn't |
 |---|---|
@@ -81,7 +86,7 @@ For a TV on the right side, plug in any device from the left side.
 
 1. Turn on developer options on the TV. Open the About page in its settings and press OK on the build or device name 7 times.
 2. In developer options, turn on ADB (or USB or wireless) debugging.
-3. On a computer with [ADB](https://developer.android.com/tools/adb): `adb connect <the TV's address>`, then `adb install -r app-19.apk`.
+3. On a computer with [ADB](https://developer.android.com/tools/adb): `adb connect <the TV's address>`, then `adb install -r app-20.apk`.
 
 **No computer?** Use a downloader app on the TV and enter `https://github.com/gricchio/PartyHub-Releases/raw/main/PartyHub.apk`. The TV will ask you to allow installs from that app first. Either way, phones and the TV need to be on the same home network.
 
@@ -96,3 +101,11 @@ For a TV on the right side, plug in any device from the left side.
 The app checks this page by itself. When there's something new, the bar at the bottom of its home screen says so. Press down to reach it, then OK. Nothing installs without someone pressing OK on the TV remote.
 
 The files here are the finished, signed app and game packs. The app ignores anything that wasn't signed with its own key.
+
+## Legal
+
+© 2026 the maker of Party Hub. All rights reserved, except for the open source parts listed in the app under Help, then About and credits.
+
+Party Hub™ is independent. It isn't made, sponsored or approved by any other game or game maker. When the app says a game is "like" another one, that only describes how it plays. Those names, including CATAN®, YAHTZEE®, BATTLESHIP®, SCRABBLE®, Wheel of Fortune®, Family Feud®, The Price Is Right®, Kahoot!®, Wits & Wagers®, Telestrations®, Azul™, Cartographers™, Codenames™, Fibbage™, FTL™, Golf With Your Friends™, Just One™, Overcooked™, Perudo™, Sushi Go!™, TRON™ and Wii™, belong to their owners.
+
+Android™ and Google TV™ are trademarks of Google LLC. Fire TV™ is a trademark of Amazon.com, Inc. or its affiliates. Wi-Fi® is a registered trademark of Wi-Fi Alliance. QR Code is a registered trademark of DENSO WAVE INCORPORATED. Roku, Samsung, LG, Apple TV, Vizio, NVIDIA Shield, Sony, TCL, Hisense, Philips and onn are named only to say what works.
