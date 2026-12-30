@@ -11,7 +11,7 @@ A party game shelf for Fire TV. The TV is the shared screen and everyone's phone
 | On the TV | |
 |---|---|
 | <img src="images/rust-bucket.jpg" alt="Rust Bucket: a ship with fires, a leak and a crew member down"><br>**Rust Bucket** | <img src="images/treasure-dig.jpg" alt="Treasure Dig: loaders digging in a dirt lot"><br>**Treasure Dig** |
-| <img src="images/reef-makers.jpg" alt="Reef Makers: four players' colorful reef maps"><br>**Reef Makers** | |
+| <img src="images/reef-makers.jpg" alt="Reef Makers: four players' colorful reef maps"><br>**Reef Makers** | <img src="images/road-trip.jpg" alt="Road Trip: what each player has packed so far"><br>**Road Trip** |
 
 | On the phones | | |
 |---|---|---|
