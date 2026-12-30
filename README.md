@@ -20,7 +20,7 @@ A party game shelf for Fire TV™, Google TV™ and Android TV™. The TV is the
 
 ## The games
 
-28 games so far, as of version 25.
+29 games so far, as of version 26.
 
 ### Work together
 
@@ -39,7 +39,7 @@ A party game shelf for Fire TV™, Google TV™ and Android TV™. The TV is the
 | **Treasure Dig** | Follow the beeps. Dig up the loot. |
 | **Tank Yard** | Bounce shots. Knock out your friends. |
 | **Hairpin** | Leave a trail. Don’t hit one. |
-| **Ballpark** | Guess the number, then pick the guess you trust. |
+| **Ballpark** | Guess, then pick the best guess. |
 
 ### Words, drawing and trivia
 
@@ -47,6 +47,7 @@ A party game shelf for Fire TV™, Google TV™ and Android TV™. The TV is the
 |---|---|
 | **Trivia** | Four answers. Fastest right one wins. |
 | **Tall Tales** | Fake an answer. Fool your friends. |
+| **Crooked Council** | Find the crooks before they run the town. |
 | **Scribble Relay** | Draw it, guess it, pass it on. |
 | **No Two Alike** | One-word clues. Matching clues cancel out. |
 | **Beacon** | One word from your keeper brings ships home. |
@@ -72,7 +73,7 @@ A party game shelf for Fire TV™, Google TV™ and Android TV™. The TV is the
 
 ## Which TVs it works on
 
-One file, `app-25.apk`, covers all of these:
+One file, `app-26.apk`, covers all of these:
 
 | Works | Doesn't |
 |---|---|
@@ -87,7 +88,7 @@ For a TV on the right side, plug in any device from the left side.
 
 1. Turn on developer options on the TV. Open the About page in its settings and press OK on the build or device name 7 times.
 2. In developer options, turn on ADB (or USB or wireless) debugging.
-3. On a computer with [ADB](https://developer.android.com/tools/adb): `adb connect <the TV's address>`, then `adb install -r app-25.apk`.
+3. On a computer with [ADB](https://developer.android.com/tools/adb): `adb connect <the TV's address>`, then `adb install -r app-26.apk`.
 
 **No computer?** Use a downloader app on the TV and enter `https://github.com/gricchio/PartyHub-Releases/raw/main/PartyHub.apk`. The TV will ask you to allow installs from that app first. Either way, phones and the TV need to be on the same home network.
 
@@ -118,6 +119,6 @@ The files here are the finished, signed app and game packs. The app ignores anyt
 
 © 2026 the maker of Party Hub. All rights reserved, except for the open source parts listed in the app under Help, then About and credits.
 
-Party Hub™ is independent. It isn't made, sponsored or approved by any other game or game maker. When the app says a game is "like" another one, that only describes how it plays. Those names, including CATAN®, YAHTZEE®, BATTLESHIP®, SCRABBLE®, Wheel of Fortune®, Family Feud®, The Price Is Right®, Kahoot!®, Wits & Wagers®, Telestrations®, Azul™, Cartographers™, Codenames™, Fibbage™, FTL™, Golf With Your Friends™, Just One™, Overcooked™, Perudo™, Sushi Go!™, TRON™ and Wii™, belong to their owners.
+Party Hub™ is independent. It isn't made, sponsored or approved by any other game or game maker. When the app says a game is "like" another one, that only describes how it plays. Those names, including CATAN®, YAHTZEE®, BATTLESHIP®, SCRABBLE®, Wheel of Fortune®, Family Feud®, The Price Is Right®, Kahoot!®, Wits & Wagers®, Telestrations®, Azul™, Cartographers™, Codenames™, Fibbage™, FTL™, Golf With Your Friends™, Just One™, Overcooked™, Perudo™, Secret Hitler™, Sushi Go!™, TRON™ and Wii™, belong to their owners.
 
 Android™ and Google TV™ are trademarks of Google LLC. Fire TV™ is a trademark of Amazon.com, Inc. or its affiliates. Wi-Fi® is a registered trademark of Wi-Fi Alliance. QR Code is a registered trademark of DENSO WAVE INCORPORATED. Roku is a trademark of Roku, Inc. Samsung, LG, Apple TV, Vizio, NVIDIA Shield, Sony, TCL, Hisense, Philips and onn are named only to say what works.
