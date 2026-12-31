@@ -20,7 +20,7 @@ A party game shelf for Fire TV™, Google TV™ and Android TV™. The TV is the
 
 ## The games
 
-31 games so far, as of version 28.
+31 games so far, as of version 29.
 
 ### Work together
 
@@ -39,7 +39,7 @@ A party game shelf for Fire TV™, Google TV™ and Android TV™. The TV is the
 | **Treasure Dig** | Follow the beeps. Dig up the loot. |
 | **Tank Yard** | Bounce shots. Knock out your friends. |
 | **Hairpin** | Leave a trail. Don’t hit one. |
-| **Ballpark** | Guess, then pick the best guess. |
+| **Ballpark** | Guess the number. Two ways to play. |
 
 ### Words, drawing and trivia
 
@@ -75,7 +75,7 @@ A party game shelf for Fire TV™, Google TV™ and Android TV™. The TV is the
 
 ## Which TVs it works on
 
-One file, `app-28.apk`, covers all of these:
+One file, `app-29.apk`, covers all of these:
 
 | Works | Doesn't |
 |---|---|
@@ -90,7 +90,7 @@ For a TV on the right side, plug in any device from the left side.
 
 1. Turn on developer options on the TV. Open the About page in its settings and press OK on the build or device name 7 times.
 2. In developer options, turn on ADB (or USB or wireless) debugging.
-3. On a computer with [ADB](https://developer.android.com/tools/adb): `adb connect <the TV's address>`, then `adb install -r app-28.apk`.
+3. On a computer with [ADB](https://developer.android.com/tools/adb): `adb connect <the TV's address>`, then `adb install -r app-29.apk`.
 
 **No computer?** Use a downloader app on the TV and enter `https://github.com/gricchio/PartyHub-Releases/raw/main/PartyHub.apk`. The TV will ask you to allow installs from that app first. Either way, phones and the TV need to be on the same home network.
 
