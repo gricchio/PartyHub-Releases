@@ -46,7 +46,7 @@ A party game shelf for Fire TV™, Google TV™ and Android TV™. The TV is the
 | Game | What it is |
 |---|---|
 | **Trivia** | Four answers. Fastest right one wins. |
-| **Crystal Caves** | Pick a topic, buzz in, and dig for points. |
+| **Crystal Caves** | Buzz in, and answer with a question. |
 | **Tall Tales** | Fake an answer. Fool your friends. |
 | **Chess Showdown** | 1v1 or bughouse, with clocks. Your phone is your board. |
 | **Crooked Council** | Find the crooks before they run the town. |
